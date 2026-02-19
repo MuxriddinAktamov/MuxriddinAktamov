@@ -56,7 +56,7 @@ I have hands-on experience developing backend applications, designing REST APIs,
 ## 🌍 Languages
 - English – B2  
 - German – A2  
-- Russian – A2  
+- Russian – B1  
 - Uzbek – Native  
 
 ---
